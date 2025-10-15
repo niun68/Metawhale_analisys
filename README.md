@@ -4,7 +4,6 @@ A compact toolkit to reproduce the operational analysis we performed on Metawhal
 It contains **standalone scripts** (you can run each one independently) and a **unified runner**
 that executes the whole pipeline end-to-end.
 
-
 ## Contents
 
 - `requirements.txt` — Python deps
